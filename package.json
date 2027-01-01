@@ -1,0 +1,17 @@
+{
+  "name": "ultron",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser viewer bots for a video URL. Each bot opens the URL in its own browser context.",
+  "bin": {
+    "ultron": "view.mjs"
+  },
+  "scripts": {
+    "start": "node view.mjs",
+    "install-browser": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

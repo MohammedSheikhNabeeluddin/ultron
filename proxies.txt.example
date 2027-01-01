@@ -1,0 +1,8 @@
+# Copy this file to proxies.txt and add your real proxies, one per line.
+# Bot 1 uses line 1, bot 2 uses line 2, and so on.
+# Format: [scheme://][user:pass@]host:port
+# Schemes: http, https, socks4, socks5 (default: http)
+#
+# http://user:pass@gate.provider.com:8080
+# socks5://user:pass@1.2.3.4:1080
+# http://5.6.7.8:3128
